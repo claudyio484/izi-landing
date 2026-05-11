@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Manrope', ui-sans-serif, system-ui;
+
+  --color-primary:     #1D412B;
+  --color-primary-mid: #166A3A;
+  --color-primary-100: #E7F6EC;
+  --color-primary-900: #0d1f16;
+
+  --color-accent:     #F97316;
+  --color-accent-100: #FFF4E8;
+  --color-accent-600: #EA6A0E;
+
+  --color-neutral-50:  #FBFBF9;
+  --color-neutral-100: #ECECEC;
+  --color-neutral-200: #E3E7E0;
+  --color-neutral-300: #D2D8D0;
+  --color-neutral-500: #6C756F;
+  --color-neutral-700: #2D332F;
+  --color-neutral-900: #151A17;
+
+  --color-bg:   #E5E9EE;
+  --color-card: #FFFFFF;
+
+  --radius-pill: 999px;
+  --radius-card: 26px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: 'Manrope', ui-sans-serif, system-ui;
+  background: #E5E9EE;
+  color: #151A17;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root { overflow-x: hidden; }
+
+/* Grid overlay utility */
+.grid-overlay {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Scroll progress bar */
+.scroll-progress {
+  position: fixed;
+  top: 0; left: 0;
+  height: 3px;
+  background: #F97316;
+  transform-origin: left;
+  z-index: 100;
+}
+
+/* Float animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-12px); }
+}
+.animate-float { animation: float 5s ease-in-out infinite; }
+
+/* Marquee */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+.animate-marquee { animation: marquee 28s linear infinite; }
+.animate-marquee:hover { animation-play-state: paused; }
+
+/* Pulse glow */
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 40px rgba(22,106,58,0.3); }
+  50%       { box-shadow: 0 0 70px rgba(22,106,58,0.6); }
+}
+.animate-pulse-glow { animation: pulse-glow 3s ease-in-out infinite; }
+
+/* Counter */
+@keyframes count-up {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
