@@ -109,10 +109,10 @@ export function Features() {
                 <p className="text-sm text-neutral-500 leading-relaxed">{f.desc}</p>
               </div>
               <div className="mt-4">
-                <span className="text-sm font-semibold text-[#166A3A] flex items-center gap-1 group-hover:gap-2 transition-all">
+                <a href="https://app.iziorders.com/auth" className="text-sm font-semibold text-[#166A3A] flex items-center gap-1 hover:gap-2 transition-all">
                   En savoir plus
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                </span>
+                </a>
               </div>
             </motion.div>
           ))}

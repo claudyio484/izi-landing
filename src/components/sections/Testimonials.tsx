@@ -3,12 +3,12 @@ import { useState, useEffect } from 'react'
 import { fadeUp } from '@/lib/utils'
 
 const testimonials = [
-  { name: 'Aminata D.', role: 'Restauratrice', city: 'Douala, CM', avatar: 'A', color: '#166A3A', quote: "IziOrders a transformé la gestion de mon restaurant. En 2 semaines, mes commandes ont augmenté de 40% grâce à la marketplace." },
-  { name: 'Koffi M.', role: 'Commerçant', city: 'Abidjan, CI', avatar: 'K', color: '#F97316', quote: "Je gérais mes commandes sur papier. Maintenant tout est sur mon téléphone et mes clients peuvent payer par Mobile Money." },
-  { name: 'Sarah B.', role: 'Hôtelière', city: 'Dakar, SN', avatar: 'S', color: '#3B82F6', quote: "La gestion des réservations est devenue ultra simple. Zéro double-booking depuis que j'utilise IziOrders." },
-  { name: 'Jean-Paul N.', role: 'Freelance Designer', city: 'Yaoundé, CM', avatar: 'J', color: '#8B5CF6', quote: "Je génère mes factures en 30 secondes et mes clients paient directement via le lien. Révolutionnaire !" },
-  { name: 'Fatou K.', role: 'Propriétaire boutique', city: 'Lomé, TG', avatar: 'F', color: '#EF4444', quote: "Mes stocks, mes commandes, mes clients — tout au même endroit. Je ne peux plus m'en passer." },
-  { name: 'David A.', role: 'Gérant café', city: 'Cotonou, BJ', avatar: 'D', color: '#10B981', quote: "Le QR code de ma boutique tourne dans tout le quartier. Mes commandes en ligne ont explosé en 1 mois." },
+  { name: 'Aminata D.', role: 'Restauratrice', city: 'Douala, CM', avatar: 'A', color: '#166A3A', quote: "En 3 semaines, mes commandes ont augmenté de 40%. Avant, je perdais des commandes WhatsApp. Maintenant tout arrive dans l'app, même la nuit." },
+  { name: 'Koffi M.', role: 'Commerçant', city: 'Abidjan, CI', avatar: 'K', color: '#F97316', quote: "Je gérais mes stocks sur un cahier. Avec IziOrders, j'ai réduit mes pertes de rupture de stock de 70%. Mes clients paient par Mobile Money sans friction." },
+  { name: 'Sarah B.', role: 'Hôtelière', city: 'Dakar, SN', avatar: 'S', color: '#3B82F6', quote: "Zéro double-booking depuis 6 mois. J'ai économisé l'équivalent de 2 semaines de travail par mois sur la gestion des réservations." },
+  { name: 'Jean-Paul N.', role: 'Freelance Designer', city: 'Yaoundé, CM', avatar: 'J', color: '#8B5CF6', quote: "Je génère mes factures en 30 secondes. Mes clients paient via le lien. J'ai été payé 3× plus vite ce mois qu'avec mes anciennes méthodes." },
+  { name: 'Fatou K.', role: 'Propriétaire boutique', city: 'Lomé, TG', avatar: 'F', color: '#EF4444', quote: "Mon chiffre d'affaires a doublé en 2 mois. Ma boutique en ligne tourne H24 même quand je dors. C'est ça la vraie liberté." },
+  { name: 'David A.', role: 'Gérant café', city: 'Cotonou, BJ', avatar: 'D', color: '#10B981', quote: "Le QR code de ma boutique circule dans tout le quartier. +180 nouveaux clients en 1 mois. Je n'aurais jamais cru que ce serait aussi simple." },
 ]
 
 export function Testimonials() {
@@ -57,7 +57,7 @@ export function Testimonials() {
             viewport={{ once: true }}
             className="text-neutral-500 text-lg"
           >
-            +2 400 entrepreneurs à travers l'Afrique nous font confiance chaque jour.
+            Des entrepreneurs de toute l'Afrique partagent leurs résultats.
           </motion.p>
         </div>
 

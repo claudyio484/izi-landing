@@ -9,6 +9,9 @@ const faqs = [
   { q: "Puis-je utiliser IziOrders sur plusieurs appareils ?", a: "Absolument. Votre compte est synchronisé en temps réel sur tous vos appareils — téléphone, tablette et ordinateur." },
   { q: "Comment fonctionne la marketplace publique ?", a: "Chaque boutique reçoit un lien unique (ex: iziorders.com/ma-boutique) que vous partagez à vos clients. Ils peuvent y parcourir vos produits et passer commande directement." },
   { q: "Puis-je annuler à tout moment ?", a: "Oui, sans engagement. Vous pouvez annuler votre abonnement à tout moment depuis les paramètres. Pas de frais cachés, pas de pénalité." },
+  { q: "L'application consomme-t-elle beaucoup de données mobiles ?", a: "Non. IziOrders est optimisé pour les connexions mobiles africaines. L'app fonctionne même sur 3G et consomme en moyenne moins de 5 Mo par heure d'utilisation active. Les images sont compressées automatiquement." },
+  { q: "Que se passe-t-il si j'arrête de payer ? Est-ce que je perds mes données ?", a: "Non, jamais. Si vous repassez au plan gratuit, vous conservez l'accès à toutes vos données historiques, vos clients, vos commandes passées. Seules les fonctionnalités Pro sont désactivées." },
+  { q: "Puis-je importer mes données depuis Excel ou un autre logiciel ?", a: "Oui, nous supportons l'import de produits et clients via fichier Excel (.xlsx). Notre équipe support peut aussi vous aider à migrer depuis d'autres outils gratuitement." },
   { q: "Mes données sont-elles sécurisées ?", a: "Toutes les données sont chiffrées et stockées sur des serveurs sécurisés. Nous ne partageons jamais vos données avec des tiers." },
   { q: "Y a-t-il un support en cas de problème ?", a: "Oui ! Notre équipe est disponible 7j/7 via le chat intégré à l'app. Les utilisateurs Pro et Business bénéficient d'un support prioritaire." },
 ]
@@ -17,7 +20,7 @@ export function FAQ() {
   const [open, setOpen] = useState<number | null>(null)
 
   return (
-    <section className="py-28 px-6" style={{ background: '#E5E9EE' }}>
+    <section id="faq" className="py-28 px-6" style={{ background: '#E5E9EE' }}>
       <div className="max-w-7xl mx-auto">
         <div className="grid md:grid-cols-[1fr_1.5fr] gap-16 items-start">
           {/* Left */}
@@ -57,7 +60,7 @@ export function FAQ() {
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true }}
-              href="#contact"
+              href="mailto:support@iziorders.com"
               whileHover={{ scale: 1.03 }}
               whileTap={{ scale: 0.97 }}
               className="inline-flex items-center gap-2 bg-[#1D412B] text-white font-semibold px-6 py-3 rounded-full text-sm hover:bg-[#166A3A] transition-colors"

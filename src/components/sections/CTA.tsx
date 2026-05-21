@@ -50,8 +50,20 @@ export function CTA() {
           viewport={{ once: true }}
           className="text-white/60 text-lg mb-10 max-w-md mx-auto"
         >
-          Rejoignez +2 400 entrepreneurs africains qui gèrent leur business avec IziOrders.
+          Rejoignez des milliers d'entrepreneurs africains. Gratuit pour démarrer. Sans carte bancaire. Sans engagement.
         </motion.p>
+
+        <motion.div
+          variants={fadeUp}
+          custom={0.25}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          className="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-2 text-sm text-white/70 mb-6"
+        >
+          <span className="w-2 h-2 rounded-full bg-[#A8F0A0] animate-pulse shrink-0" />
+          Nouvelle inscription toutes les 3 heures en moyenne
+        </motion.div>
 
         <motion.div
           variants={fadeUp}
@@ -71,7 +83,7 @@ export function CTA() {
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </motion.a>
           <motion.a
-            href="#demo"
+            href="#how-it-works"
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.97 }}
             className="flex items-center justify-center gap-2 border border-white/30 text-white font-semibold px-8 py-4 rounded-full text-base hover:bg-white/10 transition-colors"
@@ -95,7 +107,7 @@ export function CTA() {
           ].map((s) => (
             <motion.a
               key={s.label}
-              href="#"
+              href="https://app.iziorders.com"
               whileHover={{ scale: 1.05 }}
               className="flex items-center gap-3 bg-white/10 hover:bg-white/15 border border-white/20 rounded-2xl px-5 py-3 transition-all duration-200"
             >

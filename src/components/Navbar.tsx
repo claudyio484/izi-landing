@@ -4,9 +4,9 @@ import { cn } from '@/lib/utils'
 
 const links = [
   { label: 'Fonctionnalités', href: '#features' },
+  { label: 'Comment ça marche', href: '#how-it-works' },
   { label: 'Tarifs', href: '#pricing' },
-  { label: 'Secteurs', href: '#industries' },
-  { label: 'À propos', href: '#about' },
+  { label: 'FAQ', href: '#faq' },
 ]
 
 export function Navbar() {

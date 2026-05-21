@@ -155,7 +155,7 @@ export function Hero() {
           </motion.a>
 
           <motion.a
-            href="#demo"
+            href="#how-it-works"
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.97 }}
             className="flex items-center gap-3 text-white font-semibold px-6 py-4 rounded-full border border-white/25 hover:border-white/50 hover:bg-white/5 transition-all duration-200"
