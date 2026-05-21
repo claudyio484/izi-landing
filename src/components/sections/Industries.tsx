@@ -75,8 +75,9 @@ export function Industries() {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
-            className="inline-block px-3 py-1 rounded-full text-xs font-semibold text-[#166A3A] bg-[#E7F6EC] mb-4"
+            className="inline-flex items-center gap-2 bg-black/5 border border-black/10 rounded-full px-4 py-2 text-sm text-neutral-600 mb-4"
           >
+            <span className="w-2 h-2 rounded-full bg-[#166A3A] animate-pulse shrink-0" />
             Votre secteur
           </motion.span>
           <motion.h2

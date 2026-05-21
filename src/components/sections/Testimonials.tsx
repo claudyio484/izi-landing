@@ -35,8 +35,9 @@ export function Testimonials() {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
-            className="inline-block px-3 py-1 rounded-full text-xs font-semibold text-[#166A3A] bg-[#E7F6EC] mb-4"
+            className="inline-flex items-center gap-2 bg-black/5 border border-black/10 rounded-full px-4 py-2 text-sm text-neutral-600 mb-4"
           >
+            <span className="w-2 h-2 rounded-full bg-[#166A3A] animate-pulse shrink-0" />
             Témoignages
           </motion.span>
           <motion.h2
@@ -76,7 +77,7 @@ export function Testimonials() {
                 exit={{ opacity: 0, x: -40, scale: 0.95 }}
                 transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1], delay: i * 0.05 }}
                 whileHover={{ y: -5 }}
-                className="bg-white rounded-[26px] p-6 shadow-[0px_0px_20px_-4px_rgb(0_0_0_/_12%)] border border-neutral-100 flex flex-col gap-4"
+                className={`bg-white rounded-[26px] p-6 border border-neutral-100 flex flex-col gap-4 ${i === 2 ? 'hidden md:flex' : ''}`}
               >
                 {/* Stars */}
                 <div className="flex gap-0.5">

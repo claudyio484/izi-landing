@@ -5,7 +5,7 @@ const floatingCards = [
   {
     id: 'balance',
     pos: 'bottom-[28%] left-[6%]',
-    delay: 0.9,
+    delay: 0.55,
     dir: 'left' as const,
     content: (
       <div>
@@ -18,7 +18,7 @@ const floatingCards = [
   {
     id: 'income',
     pos: 'bottom-[38%] right-[5%]',
-    delay: 1.0,
+    delay: 0.62,
     dir: 'right' as const,
     content: (
       <div>
@@ -35,7 +35,7 @@ const floatingCards = [
   {
     id: 'payment',
     pos: 'bottom-[52%] left-[4%]',
-    delay: 1.1,
+    delay: 0.7,
     dir: 'left' as const,
     content: (
       <div className="flex items-center gap-3">
@@ -52,7 +52,7 @@ const floatingCards = [
   {
     id: 'users',
     pos: 'bottom-[60%] right-[4%]',
-    delay: 1.2,
+    delay: 0.78,
     dir: 'right' as const,
     content: (
       <div className="flex items-center gap-3">
@@ -71,10 +71,10 @@ const floatingCards = [
 ]
 
 const decorIcons = [
-  { pos: 'bottom-[23%] left-[22%]', delay: 1.3, icon: '📦' },
-  { pos: 'bottom-[23%] right-[22%]', delay: 1.4, icon: '💳' },
-  { pos: 'bottom-[55%] left-[20%]', delay: 1.5, icon: '📊' },
-  { pos: 'bottom-[55%] right-[20%]', delay: 1.6, icon: '🏪' },
+  { pos: 'bottom-[23%] left-[22%]', delay: 0.8, icon: '📦' },
+  { pos: 'bottom-[23%] right-[22%]', delay: 0.85, icon: '💳' },
+  { pos: 'bottom-[55%] left-[20%]', delay: 0.9, icon: '📊' },
+  { pos: 'bottom-[55%] right-[20%]', delay: 0.95, icon: '🏪' },
 ]
 
 export function Hero() {
@@ -101,25 +101,12 @@ export function Hero() {
       {/* Content */}
       <motion.div style={{ y: contentY }} className="relative z-10 flex flex-col items-center text-center px-6 max-w-4xl mx-auto">
 
-        {/* Eyebrow */}
-        <motion.div
-          initial={{ opacity: 0, y: -20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-          className="mb-6"
-        >
-          <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold"
-            style={{ background: 'rgba(168,240,160,0.15)', border: '1px solid rgba(168,240,160,0.3)', color: '#A8F0A0' }}>
-            <span className="w-2 h-2 rounded-full bg-[#A8F0A0] animate-pulse" />
-            Nouveau · Paiements Mobile Money activés
-          </span>
-        </motion.div>
 
         {/* H1 */}
         <motion.h1
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.15 }}
+          transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1], delay: 0.1 }}
           className="text-white font-extrabold leading-[1.05] tracking-tight mb-6"
           style={{ fontSize: 'clamp(2.6rem, 6vw, 5rem)' }}
         >
@@ -131,8 +118,8 @@ export function Hero() {
         <motion.p
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.3 }}
-          className="text-white/60 text-lg leading-relaxed max-w-lg mb-10"
+          transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
+          className="text-white text-lg leading-relaxed max-w-lg mb-10"
         >
           IziOrders simplifie vos commandes, produits, clients et paiements en une seule app. Pour les restaurants, commerces, hôtels et freelances.
         </motion.p>
@@ -141,7 +128,7 @@ export function Hero() {
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1], delay: 0.45 }}
+          transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1], delay: 0.28 }}
           className="flex flex-col sm:flex-row gap-4 items-center mb-10"
         >
           <motion.a
@@ -158,9 +145,9 @@ export function Hero() {
             href="#how-it-works"
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.97 }}
-            className="flex items-center gap-3 text-white font-semibold px-6 py-4 rounded-full border border-white/25 hover:border-white/50 hover:bg-white/5 transition-all duration-200"
+            className="flex items-center gap-3 text-white font-semibold p-2 pr-5 rounded-full border border-white/25 hover:border-white/50 hover:bg-white/5 transition-all duration-200"
           >
-            <div className="w-9 h-9 rounded-full bg-[#166A3A] flex items-center justify-center">
+            <div className="w-[37px] h-[37px] rounded-full bg-[#166A3A] flex items-center justify-center">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="white"><path d="M5 3l14 9-14 9V3z"/></svg>
             </div>
             Voir la démo
@@ -171,12 +158,12 @@ export function Hero() {
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          transition={{ delay: 0.6, duration: 0.5 }}
+          transition={{ delay: 0.38, duration: 0.35 }}
           className="flex flex-wrap gap-x-6 gap-y-2 justify-center text-sm text-white/40"
         >
           {['Gratuit pour démarrer', 'Aucune carte requise', 'iOS & Android'].map((t) => (
             <span key={t} className="flex items-center gap-1.5">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#166A3A" strokeWidth="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F97316" strokeWidth="2.5"><path d="M20 6L9 17l-5-5"/></svg>
               {t}
             </span>
           ))}
@@ -190,7 +177,7 @@ export function Hero() {
         <motion.div
           initial={{ opacity: 0, y: 60 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1], delay: 0.5 }}
+          transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1], delay: 0.32 }}
           style={{ y: phoneY }}
           className="animate-float absolute left-1/2 -translate-x-1/2 bottom-0 w-[280px]"
         >
@@ -238,7 +225,7 @@ export function Hero() {
             key={card.id}
             initial={{ opacity: 0, x: card.dir === 'left' ? -50 : 50 }}
             animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: card.delay }}
+            transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1], delay: card.delay }}
             className={`absolute ${card.pos} bg-white rounded-2xl shadow-xl p-4 min-w-[180px] max-w-[220px] z-20`}
           >
             {card.content}
@@ -251,7 +238,7 @@ export function Hero() {
             key={i}
             initial={{ opacity: 0, scale: 0.5 }}
             animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.5, ease: [0.34, 1.56, 0.64, 1], delay: d.delay }}
+            transition={{ duration: 0.35, ease: [0.34, 1.56, 0.64, 1], delay: d.delay }}
             className={`absolute ${d.pos} w-12 h-12 rounded-full bg-[#166A3A] flex items-center justify-center shadow-lg text-xl z-10`}
           >
             {d.icon}
@@ -263,7 +250,7 @@ export function Hero() {
       <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
-        transition={{ delay: 2 }}
+        transition={{ delay: 1.1 }}
         className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
       >
         <span className="text-white/30 text-xs font-medium">Défiler</span>

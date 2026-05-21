@@ -86,38 +86,13 @@ export function CTA() {
             href="#how-it-works"
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.97 }}
-            className="flex items-center justify-center gap-2 border border-white/30 text-white font-semibold px-8 py-4 rounded-full text-base hover:bg-white/10 transition-colors"
+            className="flex items-center gap-3 text-white font-semibold p-2 pr-5 rounded-full border border-white/30 hover:border-white/50 hover:bg-white/5 transition-all duration-200"
           >
+            <div className="w-[37px] h-[37px] rounded-full bg-[#166A3A] flex items-center justify-center">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="white"><path d="M5 3l14 9-14 9V3z"/></svg>
+            </div>
             Voir une démo
           </motion.a>
-        </motion.div>
-
-        {/* App store badges */}
-        <motion.div
-          variants={fadeUp}
-          custom={0.4}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true }}
-          className="flex flex-wrap justify-center gap-4"
-        >
-          {[
-            { label: 'App Store', icon: '🍎', sub: 'Disponible sur' },
-            { label: 'Google Play', icon: '▶', sub: 'Disponible sur' },
-          ].map((s) => (
-            <motion.a
-              key={s.label}
-              href="https://app.iziorders.com"
-              whileHover={{ scale: 1.05 }}
-              className="flex items-center gap-3 bg-white/10 hover:bg-white/15 border border-white/20 rounded-2xl px-5 py-3 transition-all duration-200"
-            >
-              <span className="text-2xl">{s.icon}</span>
-              <div className="text-left">
-                <p className="text-white/50 text-[10px]">{s.sub}</p>
-                <p className="text-white font-bold text-sm">{s.label}</p>
-              </div>
-            </motion.a>
-          ))}
         </motion.div>
       </div>
     </section>

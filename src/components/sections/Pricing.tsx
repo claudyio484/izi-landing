@@ -77,9 +77,9 @@ export function Pricing() {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
-            className="inline-block px-3 py-1 rounded-full text-xs font-semibold mb-4"
-            style={{ background: 'rgba(168,240,160,0.15)', color: '#A8F0A0', border: '1px solid rgba(168,240,160,0.3)' }}
+            className="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-2 text-sm text-white/70 mb-4"
           >
+            <span className="w-2 h-2 rounded-full bg-[#A8F0A0] animate-pulse shrink-0" />
             Nos Offres
           </motion.span>
           <motion.h2
