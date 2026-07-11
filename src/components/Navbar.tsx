@@ -69,13 +69,13 @@ export function Navbar() {
           <div className="hidden md:flex items-center gap-3">
             <a
               href="https://app.iziorders.com"
-              className="text-sm font-semibold text-white/80 hover:text-white px-4 py-2 rounded-full border border-white/20 hover:border-white/40 transition-all duration-200"
+              className="text-sm font-semibold text-white/80 hover:text-white px-6 py-4 rounded-full border border-white/20 hover:border-white/40 transition-all duration-200"
             >
               Se connecter
             </a>
             <a
               href="https://app.iziorders.com/auth"
-              className="text-sm font-semibold bg-[#166A3A] hover:bg-[#1D412B] text-white px-5 py-2 rounded-full transition-all duration-200 hover:scale-105 active:scale-95"
+              className="text-sm font-semibold bg-[#166A3A] hover:bg-[#1D412B] text-white px-6 py-4 rounded-full transition-all duration-200 hover:scale-105 active:scale-95"
             >
               S'inscrire gratuitement
             </a>

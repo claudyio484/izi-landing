@@ -99,7 +99,7 @@ export function Hero() {
       />
 
       {/* Content */}
-      <motion.div style={{ y: contentY }} className="relative z-10 flex flex-col items-center text-center px-6 max-w-4xl mx-auto">
+      <motion.div style={{ y: contentY }} className="relative z-10 flex flex-col items-center text-center px-6 pt-12 max-w-4xl mx-auto">
 
 
         {/* H1 */}
@@ -121,7 +121,7 @@ export function Hero() {
           transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
           className="text-white text-lg leading-relaxed max-w-lg mb-10"
         >
-          IziOrders simplifie vos commandes, produits, clients et paiements en une seule app. Pour les restaurants, commerces, hôtels et freelances.
+          IziOrders simplifie vos commandes, produits, clients et paiements en une seule app. Pour les restaurants, commerces et hôtels.
         </motion.p>
 
         {/* CTAs */}
@@ -145,7 +145,7 @@ export function Hero() {
             href="#how-it-works"
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.97 }}
-            className="flex items-center gap-3 text-white font-semibold p-2 pr-5 rounded-full border border-white/25 hover:border-white/50 hover:bg-white/5 transition-all duration-200"
+            className="flex items-center gap-3 text-neutral-900 font-semibold p-2 pr-5 rounded-full bg-white hover:bg-neutral-100 transition-all duration-200"
           >
             <div className="w-[37px] h-[37px] rounded-full bg-[#166A3A] flex items-center justify-center">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="white"><path d="M5 3l14 9-14 9V3z"/></svg>
@@ -154,24 +154,10 @@ export function Hero() {
           </motion.a>
         </motion.div>
 
-        {/* Trust signals */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 0.38, duration: 0.35 }}
-          className="flex flex-wrap gap-x-6 gap-y-2 justify-center text-sm text-white/40"
-        >
-          {['Gratuit pour démarrer', 'Aucune carte requise', 'iOS & Android'].map((t) => (
-            <span key={t} className="flex items-center gap-1.5">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F97316" strokeWidth="2.5"><path d="M20 6L9 17l-5-5"/></svg>
-              {t}
-            </span>
-          ))}
-        </motion.div>
       </motion.div>
 
       {/* Phone mockup + floating cards */}
-      <div className="relative z-10 w-full max-w-5xl mx-auto mt-16 px-4" style={{ height: '420px' }}>
+      <div className="relative z-10 w-full max-w-6xl mx-auto mt-10 px-4" style={{ height: '560px' }}>
 
         {/* Phone */}
         <motion.div
@@ -179,44 +165,13 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1], delay: 0.32 }}
           style={{ y: phoneY }}
-          className="animate-float absolute left-1/2 -translate-x-1/2 bottom-0 w-[280px]"
+          className="absolute left-1/2 -translate-x-1/2 bottom-0 w-[760px]"
         >
-          {/* iPhone frame */}
-          <div className="relative rounded-[40px] border-[8px] border-[#2a2a2a] bg-[#1a1a1a] shadow-2xl shadow-black/60 overflow-hidden" style={{ height: '420px' }}>
-            {/* Notch */}
-            <div className="absolute top-3 left-1/2 -translate-x-1/2 w-24 h-6 bg-[#1a1a1a] rounded-full z-10" />
-            {/* Screen */}
-            <div className="w-full h-full bg-[#E5E9EE] overflow-hidden pt-8">
-              {/* App UI preview */}
-              <div className="px-3 pt-3">
-                <div className="bg-[#1D412B] rounded-2xl p-3 mb-3">
-                  <p className="text-white/60 text-[9px] font-medium mb-0.5">Chiffre d'affaires</p>
-                  <p className="text-white text-lg font-bold">247 500 FCFA</p>
-                  <p className="text-green-400 text-[9px]">↑ +12.4% ce mois</p>
-                </div>
-                <div className="grid grid-cols-2 gap-2 mb-3">
-                  {[{label:'Commandes', val:'127', icon:'📦'},{label:'Clients', val:'84', icon:'👥'}].map(k => (
-                    <div key={k.label} className="bg-white rounded-xl p-2.5 shadow-sm">
-                      <span className="text-base">{k.icon}</span>
-                      <p className="text-[10px] text-neutral-500 mt-0.5">{k.label}</p>
-                      <p className="text-sm font-bold text-neutral-900">{k.val}</p>
-                    </div>
-                  ))}
-                </div>
-                <div className="bg-white rounded-xl p-2.5 shadow-sm mb-2">
-                  <p className="text-[9px] text-neutral-500 font-semibold mb-2">Commandes récentes</p>
-                  {['Pizza Royale','Burger Classique','Yassa Poulet'].map((o, i) => (
-                    <div key={o} className="flex items-center justify-between py-1 border-b border-neutral-100 last:border-0">
-                      <span className="text-[9px] font-medium text-neutral-800">{o}</span>
-                      <span className={`text-[8px] px-1.5 py-0.5 rounded-full font-semibold ${i === 0 ? 'bg-green-100 text-green-700' : i === 1 ? 'bg-orange-100 text-orange-700' : 'bg-blue-100 text-blue-700'}`}>
-                        {i === 0 ? 'Livré' : i === 1 ? 'En cours' : 'Nouveau'}
-                      </span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
+          <img
+            src="/phone-hero.png"
+            alt="IziOrders app dashboard"
+            className="w-full h-auto object-contain drop-shadow-2xl"
+          />
         </motion.div>
 
         {/* Floating stat cards */}

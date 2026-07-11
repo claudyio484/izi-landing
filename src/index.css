@@ -45,9 +45,11 @@ body {
 /* Grid overlay utility */
 .grid-overlay {
   background-image:
-    linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
-  background-size: 48px 48px;
+    linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px);
+  background-size: 90px 90px;
+  -webkit-mask-image: radial-gradient(ellipse 55% 55% at 50% 50%, black 0%, transparent 80%);
+  mask-image: radial-gradient(ellipse 55% 55% at 50% 50%, black 0%, transparent 80%);
 }
 
 /* Scroll progress bar */
